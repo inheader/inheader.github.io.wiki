@@ -1,1 +1,1 @@
-@bingbo [blog](https://inheader.github.io/)
+@inheader [blog](https://inheader.github.io/)

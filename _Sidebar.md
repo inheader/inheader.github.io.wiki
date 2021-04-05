@@ -42,7 +42,7 @@
 
 
 ### HTML&CSS&JS
-
+  * **[js跨域请求方法](https://github.com/inheader/inheader.github.io/wiki/js%E8%B7%A8%E5%9F%9F%E8%AF%B7%E6%B1%82%E6%96%B9%E6%B3%95)**
 
 ### JAVA
 
